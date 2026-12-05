@@ -20,7 +20,11 @@
   * `metricKind`：區分 `GAUGE`（特定時間點量測值）、`CUMULATIVE`（累積值）與 `DELTA`（特定區間變化量）。
 * **多專案監控範圍：** 需確認 Scoping project 與 Metrics scope 設定，避免跨專案指標混用或遺漏。
 
----
+---https://status.cloud.google.com/
+
+https://support.google.com/analytics/answer/9304153
+
+
 
 ## 2. 告警與主動驗證檢查清單
 
@@ -35,3 +39,89 @@
 * **最小權限與 APL 鎖定：** 監控與自動化寫入身分應遵循最小權限原則與 `API/APL_DISPATCH_LOCK.md` 規範，避免授予超出任務所需的寬鬆權限或暴露敏感金鑰。
 * **零私人定位外洩：** 指標標籤、日誌指標與告警 Payload 僅允許記錄去識別化系統狀態與區域／任務摘要，嚴禁夾帶司機精確安全座標或個人識別資訊。
 * **非合作與分支界線：** 本說明僅用於 `Lightning-Empire` 唯一分支之系統觀測規範，不代表與 Uber Eats 存在合作或資料串接授權；模型代號統一使用 `Gemini_2.5`。
+
+ DOCS_MD/CLOUD_MONITORING_CHECKLIST.md 的 VM CPU 使用率 與 端點可用性（Uptime Check） 查詢範例（涵蓋 Monitoring filter 與 PromQL），以及建議放置的位置與整合區塊。
+一、建議放在 DOCS_MD/CLOUD_MONITORING_CHECKLIST.md 的哪裡？
+最合適的位置是放在原本的 「2. 告警與主動驗證檢查清單」 之後（可新增為 「2.1 常用查詢語法範例（Monitoring Filter 與 PromQL）」 或獨立成 「3. 查詢語法範例」，再將原本的「3. Lightning Empire 權限與隱私隔離檢核」順延為第 4 節），這樣在實際排查告警或設定圖表時，可以直接對照指標與查詢語法。
+二、VM CPU 使用率與端點可用性查詢範例
+1. Monitoring Filter（適合 REST API、告警條件篩選器）
+ * VM CPU 使用率（依特定 VM 實例或區域篩選）：
+   resource.type = "gce_instance"
+AND metric.type = "compute.googleapis.com/instance/cpu/utilization"
+AND resource.labels.zone = "asia-east1-b"
+
+ * 端點可用性檢查失敗（Uptime Check check_passed 為 false）：
+   metric.type = "monitoring.googleapis.com/uptime_check/check_passed"
+AND metric.labels.check_id = "YOUR_UPTIME_CHECK_ID"
+AND metric.labels.check_passed = false
+
+ * 端點回應延遲（Uptime Check request_latency）：
+   metric.type = "monitoring.googleapis.com/uptime_check/request_latency"
+AND metric.labels.check_id = "YOUR_UPTIME_CHECK_ID"
+
+2. PromQL（適合 Metrics Explorer Code 分頁、自訂儀表板圖表與 PromQL 告警政策）
+在 Cloud Monitoring 的傳統 PromQL 對應規則中，指標名稱會將第一個 / 轉為 :，其餘 . 與 / 轉為 _（例如 [compute.googleapis.com/instance/cpu/utilization](https://compute.googleapis.com/instance/cpu/utilization) 對應 compute_googleapis_com:instance_cpu_utilization）。
+ * VM CPU 使用率（保留各實例原始比例、不跨實例直接加總，並可搭配門檻判斷如 > 0.80）：
+   compute_googleapis_com:instance_cpu_utilization{
+  monitored_resource="gce_instance",
+  zone=~"asia-east1-.*"
+}
+
+ * 端點可用性通過率（計算過去 5 分鐘各探測節點通過比例）：
+   avg_over_time(
+  monitoring_googleapis_com:uptime_check_check_passed{
+    check_id="YOUR_UPTIME_CHECK_ID"
+  }[5m]
+)
+
+ * 端點回應延遲（觀察各檢查位置平均延遲，毫秒級視指標單位而定）：
+   avg by (checker_location) (
+  monitoring_googleapis_com:uptime_check_request_latency{
+    check_id="YOUR_UPTIME_CHECK_ID"
+  }
+)
+
+三、可直接貼入 DOCS_MD/CLOUD_MONITORING_CHECKLIST.md 的新增段落
+你可以把下面這段 Markdown 直接插入 DOCS_MD/CLOUD_MONITORING_CHECKLIST.md 的「2. 告警與主動驗證檢查清單」下方：
+---
+
+## 3. 常用查詢語法範例（Monitoring Filter 與 PromQL）
+
+> 提醒：以下範例僅監測基礎設施與端點可用性，查詢標籤與告警通知內容皆不得包含司機本機加密安全座標或個人識別資訊。
+
+### 3.1 Monitoring Filter 範例
+* **VM CPU 使用率（指定區域）：**
+  ```text
+  resource.type = "gce_instance"
+  AND metric.type = "[compute.googleapis.com/instance/cpu/utilization](https://compute.googleapis.com/instance/cpu/utilization)"
+  AND resource.labels.zone = "asia-east1-b"
+
+ * 端點可用性失敗檢查（指定 check_id）：
+   metric.type = "[monitoring.googleapis.com/uptime_check/check_passed](https://monitoring.googleapis.com/uptime_check/check_passed)"
+AND metric.labels.check_id = "YOUR_UPTIME_CHECK_ID"
+AND metric.labels.check_passed = false
+
+3.2 PromQL 範例
+ * VM CPU 使用率（依 VM 實例檢視，避免跨實例直接相加）：
+   compute_googleapis_com:instance_cpu_utilization{
+  monitored_resource="gce_instance",
+  zone=~"asia-east1-.*"
+}
+
+ * 端點可用性（5 分鐘平均通過狀態）：
+   avg_over_time(
+  monitoring_googleapis_com:uptime_check_check_passed{
+    check_id="YOUR_UPTIME_CHECK_ID"
+  }[5m]
+)
+
+ * 端點回應延遲（依檢查位置分組平均）：
+   avg by (checker_location) (
+  monitoring_googleapis_com:uptime_check_request_latency{
+    check_id="YOUR_UPTIME_CHECK_ID"
+  }
+)
+
+
+<FollowUp label="想把這段內容合併進整份更新後的 CLOUD_MONITORING_CHECKLIST.md 嗎？" query="幫我把這段查詢語法範例合併進完整的 DOCS_MD/CLOUD_MONITORING_CHECKLIST.md，讓我一次複製更新。"/>
+
