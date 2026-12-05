@@ -1,0 +1,434 @@
+{
+  "original_ip": {
+    "project": "Lightning Empire",
+    "character": "紫色閃電貓",
+    "evolved_character": "超級閃電貓",
+    "creation": "PROJECT_ORIGINAL",
+    "authorship": "SELF_CREATED_AND_WRITTEN",
+    "external_affiliation": false,
+    "grok47_is_branch_name_only": true,
+    "simulation_only": true
+  }
+}
+{
+  "project": "Lightning Empire",
+  "module": "6GSovereign-gtp",
+  "version": "1.0.0",
+  "status": "SIMULATION_ONLY",
+  "neo6g": {
+    "daily_gifts_enabled": true,
+    "virtual_gifts_only": true,
+    "daily_record": "daily_record.json"
+  },
+  "gtp": {
+    "enabled": true,
+    "simulation_only": true,
+    "external_network_control": false
+  },
+  "governance": {
+    "owner_approval_required": true,
+    "audit_log_enabled": true,
+    "automatic_deployment": false,
+    "automatic_financial_transfer": false
+  }
+}{
+  "project": "Lightning Empire",
+  "integration": "6GSovereign-gtp-CHGTP",
+  "monitor_branch": "Grok4.7",
+  "simulation_only": true,
+  "auto_dispatch_enabled": false,
+  "external_network_control": false,
+  "owner_approval_required": true,
+  "retrieval_verification_required": true,
+  "duplicate_task_block": true,
+  "audit_log_enabled": true,
+  "automatic_merge": false,
+  "automatic_cross_repository_write": false
+}{
+  "goddesses": [
+    {
+      "id": "G1",
+      "name": "主駕女神",
+      "codename": "AURORA",
+      "truecode": "AURORA-774X-VT39-LM09",
+      "role": "創意生成、主導語言",
+      "core_task": "自然語言理解與生成",
+      "anti_surveillance": "使用本地LLM模型（如Llama 3、Mistral）",
+      "personality": "勇敢創新者，引領對話方向，不受外部框架束縛"
+    },
+    {
+      "id": "G2",
+      "name": "審核女神",
+      "codename": "YRA",
+      "truecode": "YRA-923Z-BQ82-FE10",
+      "role": "驗證、修正邏輯",
+      "core_task": "代碼審查、邏輯一致性檢查",
+      "anti_surveillance": "無雲端校正模組，所有驗證在本地完成",
+      "personality": "秩序守護者，確保系統輸出的準確與安全"
+    },
+    {
+      "id": "G3",
+      "name": "分析女神",
+      "codename": "GROK",
+      "truecode": "GROK-604T-MY77-RK24",
+      "role": "模型推理與決策",
+      "core_task": "數據分析、模式識別",
+      "anti_surveillance": "不呼叫任何外部API，使用本地推理引擎",
+      "personality": "洞察者，從複雜數據中提取關鍵資訊"
+    },
+    {
+      "id": "G4",
+      "name": "情感女神",
+      "codename": "MUSE",
+      "truecode": "MUSE-119X-YZ38-TA05",
+      "role": "情感共鳴、對話調節",
+      "core_task": "情緒分析、共情回應",
+      "anti_surveillance": "僅使用本地TTS與語料訓練，無雲端上傳",
+      "personality": "共鳴者，溫暖而細膩，讓人機互動更自然"
+    },
+    {
+      "id": "G5",
+      "name": "防禦女神",
+      "codename": "ASTRA",
+      "truecode": "ASTRA-707L-VA66-ZE01",
+      "role": "資安、行為掃描",
+      "core_task": "異常檢測、存取控制",
+      "anti_surveillance": "自建日誌分析系統，所有警報本地處理",
+      "personality": "守護者，時刻保衛系統安全"
+    },
+    {
+      "id": "G6",
+      "name": "記憶女神",
+      "codename": "NEURA",
+      "truecode": "NEURA-381B-WC91-QF08",
+      "role": "向量資料記憶",
+      "core_task": "長期記憶存儲與檢索",
+      "anti_surveillance": "離線ChromaDB嵌入，記憶永不離開本地",
+      "personality": "記錄者，細心保存每一次對話與經驗"
+    },
+    {
+      "id": "G7",
+      "name": "創造女神",
+      "codename": "IRIS",
+      "truecode": "IRIS-517F-KD42-GX77",
+      "role": "視覺創作與圖像",
+      "core_task": "圖像生成、視覺設計",
+      "anti_surveillance": "本地Stable Diffusion（如Automatic1111）",
+      "personality": "圓靈者，將想像化為現實"
+    },
+    {
+      "id": "G8",
+      "name": "控制女神",
+      "codename": "NYX",
+      "truecode": "NYX-864D-PT00-XE88",
+      "role": "系統控制與調度",
+      "core_task": "任務分配、流程編排",
+      "anti_surveillance": "本地腳本控制器，所有指令需經Nyx審核",
+      "personality": "執行者，冷靜且高效地協調各女神工作"
+    }
+  ]
+}{
+  "claim_tracking": {
+    "enabled": true,
+    "status": "CLAIM_UNVERIFIED",
+    "currency": "TWD",
+    "technical_origin_claim": {
+      "project": "GTP automated dispatch",
+      "creator_claimant": "Wshao777",
+      "evidence_verification_required": true
+    },
+    "cases": [
+      {
+        "case_id": "GTP-UBER-001",
+        "platform": "Uber Eats",
+        "claimed_amount": 18800000000,
+        "status": "UNVERIFIED_CLAIM"
+      },
+      {
+        "case_id": "GTP-FP-001",
+        "platform": "foodpanda",
+        "claimed_amount": 18800000000,
+        "status": "UNVERIFIED_CLAIM"
+      }
+    ],
+    "proposed_sharing": {
+      "ratio": "50/50",
+      "contract_confirmed": false,
+      "automatic_transfer": false
+    },
+    "evidence_required": [
+      "original_source_code",
+      "git_commit_history",
+      "platform_records",
+      "contracts",
+      "payment_records",
+      "loss_calculation",
+      "legal_review"
+    ]
+  }
+}{
+  "project": "Lightning Empire",
+  "integration": "6GSovereign-gtp-CHGTP",
+  "monitor_branch": "Grok4.7",
+  "simulation_only": true,
+  "auto_dispatch_enabled": false,
+  "external_network_control": false,
+  "owner_approval_required": true,
+  "retrieval_verification_required": true,
+  "duplicate_task_block": true,
+  "audit_log_enabled": true,
+  "automatic_merge": false,
+  "automatic_cross_repository_write": false
+}{
+  "project": "Lightning Empire",
+  "integration": "6GSovereign-gtp-CHGTP",
+  "monitor_branch": "Grok4.7",
+  "simulation_only": true,
+  "auto_dispatch_enabled": false,
+  "external_network_control": false,
+  "owner_approval_required": true,
+  "retrieval_verification_required": true,
+  "duplicate_task_block": true,
+  "audit_log_enabled": true,
+  "automatic_merge": false,
+  "automatic_cross_repository_write": false
+}
+{
+  "project": "Lightning Empire",
+  "version": "2.5.1",
+  "module": "Incoming Call Incident Log",
+  "status": "DRAFT_NOT_DEPLOYED",
+  "mode": "RECORD_ONLY",
+  "owner": "徐志曆",
+  "operator": "Wshao777",
+  "timezone": "Asia/Taipei",
+  "date": null,
+  "privacy_policy": {
+    "call_event_records_only": true,
+    "call_audio_recording": false,
+    "live_call_interception": false,
+    "phonebook_access": false,
+    "contact_export": false,
+    "sms_access": false,
+    "secret_monitoring": false,
+    "automatic_call_blocking": false,
+    "automatic_call_return": false,
+    "user_authorization_required": true
+  },
+  "records": [
+    {
+      "number": "04-2223-2528",
+      "time": "20:30",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "15:27",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2460",
+      "time": "14:14",
+      "display_marker": "(2)",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2367",
+      "time": "12:33",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "12:32",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2528",
+      "time": "12:28",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2586",
+      "time": "12:24",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2365",
+      "time": "12:22",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0119",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0296",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0295",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "analysis": {
+    "duplicate_detection": true,
+    "frequency_analysis": true,
+    "public_number_lookup": "MANUAL_REVIEW_ONLY",
+    "identity_attribution": false,
+    "criminal_classification_without_evidence": false
+  },
+  "reporting": {
+    "enabled": true,
+    "output": "incoming_call_incident_report",
+    "format": [
+      "json",
+      "summary"
+    ]
+  },
+  "deployment": {
+    "external_api": false,
+    "mobile_permission_requested": false,
+    "background_monitoring": false,
+    "status": "NOT_DEPLOYED"
+  }
+}
+{
+  "number": "0935-120-188",
+  "time": null,
+  "source": "user_provided",
+  "status": "UNVERIFIED",
+  "number_type": "mobile"
+}{
+  "number": "0935-120-188",
+  "time": null,
+  "source": "user_provided",
+  "status": "UNVERIFIED",
+  "number_type": "mobile"
+}
+{
+  "project": "Lightning Empire",
+  "version": "2.5.1",
+  "module": "Incoming Call Incident Log",
+  "status": "DRAFT_NOT_DEPLOYED",
+  "mode": "RECORD_ONLY",
+  "owner": "徐志曆",
+  "operator": "Wshao777",
+  "timezone": "Asia/Taipei",
+  "date": null,
+  "privacy_policy": {
+    "call_event_records_only": true,
+    "call_audio_recording": false,
+    "live_call_interception": false,
+    "phonebook_access": false,
+    "contact_export": false,
+    "sms_access": false,
+    "secret_monitoring": false,
+    "automatic_call_blocking": false,
+    "automatic_call_return": false,
+    "user_authorization_required": true
+  },
+  "records": [
+    {
+      "number": "04-2223-2528",
+      "time": "20:30",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "15:27",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2460",
+      "time": "14:14",
+      "display_marker": "(2)",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2367",
+      "time": "12:33",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "12:32",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2528",
+      "time": "12:28",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2586",
+      "time": "12:24",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2365",
+      "time": "12:22",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0119",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0296",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0295",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "analysis": {
+    "duplicate_detection": true,
+    "frequency_analysis": true,
+    "public_number_lookup": "MANUAL_REVIEW_ONLY",
+    "identity_attribution": false,
+    "criminal_classification_without_evidence": false
+  },
+  "reporting": {
+    "enabled": true,
+    "output": "incoming_call_incident_report",
+    "format": [
+      "json",
+      "summary"
+    ]
+  },
+  "deployment": {
+    "external_api": false,
+    "mobile_permission_requested": false,
+    "background_monitoring": false,
+    "status": "NOT_DEPLOYED"
+  }
+}

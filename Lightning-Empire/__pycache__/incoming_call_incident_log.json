@@ -1,0 +1,134 @@
+{
+  "project": "Lightning Empire",
+  "integration": "6GSovereign-gtp-CHGTP",
+  "monitor_branch": "Grok4.7",
+  "simulation_only": true,
+  "auto_dispatch_enabled": false,
+  "external_network_control": false,
+  "owner_approval_required": true,
+  "retrieval_verification_required": true,
+  "duplicate_task_block": true,
+  "audit_log_enabled": true,
+  "automatic_merge": false,
+  "automatic_cross_repository_write": false
+}
+{
+  "project": "Lightning Empire",
+  "version": "2.5.1",
+  "module": "Incoming Call Incident Log",
+  "status": "DRAFT_NOT_DEPLOYED",
+  "mode": "RECORD_ONLY",
+  "owner": "徐志曆",
+  "operator": "Wshao777",
+  "timezone": "Asia/Taipei",
+  "date": null,
+  "privacy_policy": {
+    "call_event_records_only": true,
+    "call_audio_recording": false,
+    "live_call_interception": false,
+    "phonebook_access": false,
+    "contact_export": false,
+    "sms_access": false,
+    "secret_monitoring": false,
+    "automatic_call_blocking": false,
+    "automatic_call_return": false,
+    "user_authorization_required": true
+  },
+  "records": [
+    {
+      "number": "04-2223-2528",
+      "time": "20:30",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "15:27",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2460",
+      "time": "14:14",
+      "display_marker": "(2)",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2367",
+      "time": "12:33",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2306",
+      "time": "12:32",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2528",
+      "time": "12:28",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2586",
+      "time": "12:24",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-2365",
+      "time": "12:22",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0119",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0296",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    },
+    {
+      "number": "04-2223-0295",
+      "time": "12:20",
+      "source": "user_provided",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "analysis": {
+    "duplicate_detection": true,
+    "frequency_analysis": true,
+    "public_number_lookup": "MANUAL_REVIEW_ONLY",
+    "identity_attribution": false,
+    "criminal_classification_without_evidence": false
+  },
+  "reporting": {
+    "enabled": true,
+    "output": "incoming_call_incident_report",
+    "format": [
+      "json",
+      "summary"
+    ]
+  },
+  "deployment": {
+    "external_api": false,
+    "mobile_permission_requested": false,
+    "background_monitoring": false,
+    "status": "NOT_DEPLOYED"
+  }
+}
+{
+  "number": "0935-120-188",
+  "time": null,
+  "source": "user_provided",
+  "status": "UNVERIFIED",
+  "number_type": "mobile"
+}

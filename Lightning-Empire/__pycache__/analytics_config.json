@@ -1,0 +1,38 @@
+{
+  "project": "National_Disaster_Defense_2D_Lightning",
+  "repository": {
+    "owner": "Wshao777",
+    "repo": "GitHub5200",
+    "branch": "README_Renderer",
+    "directory": ".github/工作流程/数据/分析"
+  },
+  "analytics": {
+    "provider": "Google Analytics 4",
+    "account": {
+      "email": "Wshao777opscenter@gmail.com",
+      "account_name": "Default Account for Firebase",
+      "account_id": "367157519"
+    },
+    "property": {
+      "name": "aidev-40af7 GA4",
+      "property_id": "503595019",
+      "firebase_project": "aidev-40af7",
+      "firebase_project_name": "Default Account for Firebase",
+      "data_stream": "aidev-40af7"
+    },
+    "report_status": "no_available_data",
+    "captured_at": "2026-11-27T23:41:00+08:00"
+  },
+  "linked_files": {
+    "json": "analytics_config.json",
+    "python": "national_disaster_defense.py",
+    "javascript": "national_disaster_defense.js",
+    "workflow_yml": "README_Renderer.yml"
+  },
+  "safety": {
+    "human_override": true,
+    "emergency_stop": true,
+    "no_unattended_physical_control": true,
+    "autonomous_weapon_control": false
+  }
+}
