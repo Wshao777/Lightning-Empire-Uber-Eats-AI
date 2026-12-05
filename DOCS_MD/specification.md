@@ -4,7 +4,7 @@
 
 ## 1. 系統概述
 - 目標：境外威脅反制、AI 自動化節目生成、氣候穩定派單
-- 核心發明人：Hus Chih Li (Wshao777)
+- 核心發明人：Hus Chih Li (Wshao777)徐志曆
 
 ## 2. 模組架構
 - Grok Build 調度層
