@@ -1,0 +1,26 @@
+{
+  "repo_url": "https://github.com/Wshao777/Lightning-Empire-Uber-Eats-AI",
+  "active_branch": "Lightning-Empire",
+  "model_role": "Gemini_2.5",
+  "apl_locked": true,
+  "driver_location_isolated": true,
+  "route_map_status": "READY_LOCAL_ISOLATED",
+  "route_snapshot": {
+    "model_name": "Gemini_2.5",
+    "branch": "Lightning-Empire",
+    "safety_state": "CAUTION_TRAFFIC_OR_WEATHER",
+    "grid_zone": "PUBLIC_GRID_ZONE_A",
+    "local_gps_isolated": true
+  },
+  "radar_dispatch_permission": "ALLOW_GRID_ONLY",
+  "started_at": "2026-12-05T16:13:00.000000+00:00",
+  "closed_at": "2026-12-05T16:13:00.050000+00:00",
+  "status": "CLOSED",
+  "notes": [
+    "Guardrails verified: single-branch, Gemini_2.5, APL locked.",
+    "All core governance & monitoring docs present.",
+    "Gemini_2.5 route map check via Gemini_2.5.py -> READY_LOCAL_ISOLATED (CAUTION_TRAFFIC_OR_WEATHER @ PUBLIC_GRID_ZONE_A)",
+    "Radar dispatch APL check -> ALLOW_GRID_ONLY (requester=OPER_AI_GOVERNANCE, scope=grid_zone_summary_only, apl_spec=True)",
+    "Studio closed: 入口與模組檢核完成，執行關門工作室"
+  ]
+}
