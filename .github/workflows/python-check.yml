@@ -1,0 +1,133 @@
+
+name: Lightning-Empire Python Check
+
+on:
+  push:
+    branches:
+      - Lightning-Empire
+
+  pull_request:
+    branches:
+      - Lightning-Empire
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout selected Python files
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /Lightning-Empire/AI-main.py
+            /Lightning-Empire/dispatch_backend.py
+            /Gemini_2.5.py
+            /Lightning-Empire/uber_eats_backend.py
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax only
+        shell: python
+        run: |
+          from pathlib import Path
+          import tokenize
+          import sys
+
+          required = Path("Lightning-Empire/AI-main.py")
+
+          optional = [
+              Path("Lightning-Empire/dispatch_backend.py"),
+              Path("Gemini_2.5.py"),
+              Path("Lightning-Empire/uber_eats_backend.py"),
+          ]
+
+          if not required.is_file():
+              print(f"[FAIL] Required file missing: {required}")
+              sys.exit(1)
+
+          checked = 0
+
+          for path in [required, *optional]:
+              if not path.is_file():
+                  print(f"[SKIP] Not found: {path}")
+                  continue
+
+              with tokenize.open(str(path)) as source_file:
+                  source = source_file.read()
+
+              compile(source, str(path), "exec")
+
+              print(f"[PASS] Syntax valid: {path}")
+              checked += 1
+
+          if checked == 0:
+              sys.exit(1)
+
+          print(f"[PASS] Completed: {checked} Python files.")
+run-name: name: Lightning-Empire Python Check
+
+on:
+  push:
+    branches:
+      - Lightning-Empire
+  pull_request:
+    branches:
+      - Lightning-Empire
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax
+        shell: bash
+        run: |
+          set -e
+
+          FILES=(
+            "Lightning-Empire/AI-main.py"
+            "Lightning-Empire/dispatch_backend.py"
+            "Gemini_2.5.py"
+            "Lightning-Empire/uber_eats_backend.py"
+          )
+
+          FOUND=0
+
+          for FILE in "${FILES[@]}"; do
+            if [ -f "$FILE" ]; then
+              echo "Checking: $FILE"
+              python -m py_compile "$FILE"
+              FOUND=1
+            else
+              echo "SKIP: $FILE not found"
+            fi
+          done
+
+          if [ "$FOUND" -eq 0 ]; then
+            echo "ERROR: No Python source files found."
+            exit 1
+          fi
+
+          echo "PASS: Python syntax check completed."
