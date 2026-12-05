@@ -1,0 +1,44 @@
+
+{
+  "project": "Lightning Empire",
+  "branch": "Lightning-Empire",
+  "owner": "Wshao777",
+  "monitoring": {
+    "enabled": false,
+    "provider": "Google Cloud Monitoring",
+    "region": "asia-east1",
+    "metrics": [
+      "vm_cpu_utilization",
+      "uptime_check_passed",
+      "uptime_check_request_latency",
+      "service_health"
+    ],
+    "alerting": {
+      "enabled": false,
+      "notification_channel": "Wshao777opscenter@gmail.com"
+    }
+  },
+  "analytics": {
+    "provider": "Google Analytics 4",
+    "property_id": "503595019",
+    "measurement_id": "",
+    "events": [
+      "select_portal_view"
+    ],
+    "enabled": false
+  },
+  "google_drive": {
+    "monitoring_enabled": false,
+    "gemini_access": "not_configured"
+  },
+  "privacy": {
+    "allow_precise_driver_gps": false,
+    "allow_personal_identifiers": false,
+    "allow_secret_keys_in_repository": false
+  },
+  "apl": {
+    "permission_lock": true,
+    "default_policy": "DENY",
+    "external_ai_requires_approval": true
+  }
+}
