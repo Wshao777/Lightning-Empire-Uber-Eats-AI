@@ -1,0 +1,28 @@
+bot:
+  name: AlThunderBot
+  project: Uber_Eats_Driver_Reminder_Bot
+
+testing:
+  mode: unlimited
+  duration_days: null
+  auto_stop: false
+  manual_stop_command: test_stop
+
+reminder:
+  enabled: false
+  manual_confirmation: true
+
+order:
+  verification: last_three_digits
+
+platform:
+  uber_eats:
+    assistance_only: true
+  foodpanda:
+    enabled: false
+
+safety:
+  auto_accept: false
+  auto_reject: false
+  auto_cancel: false
+  control_official_app: false
