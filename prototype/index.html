@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Lightning Empire 本機溫度情境模擬原型。">
+  <title>Lightning Empire｜溫度情境模擬</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#main"><span class="brand-mark">ϟ</span> LIGHTNING EMPIRE</a>
+    <span class="status-pill"><span class="status-dot"></span>本機原型 · 無外部連線</span>
+  </header>
+  <main id="main" class="shell">
+    <section class="intro">
+      <p class="eyebrow">LOCAL TEMPERATURE SCENARIO</p>
+      <h1>溫度情境模擬</h1>
+      <p class="lead">調整室內目標、假設室外溫度與保溫係數，查看簡化模型中的逐時變化。</p>
+      <div class="notice"><strong>模擬展示</strong><span>不控制真實設備、天氣或全球氣候。數值是合成示例，不能作為工程或安全依據。</span></div>
+    </section>
+
+    <section class="panel form-panel" aria-labelledby="input-title">
+      <div class="section-title"><div><p class="eyebrow">INPUT</p><h2 id="input-title">設定情境參數</h2></div><span class="local-label">資料只在此頁計算</span></div>
+      <div class="fields">
+        <label>室內初始溫度 <span id="room-value" class="value">24°C</span><input id="room-temp" type="range" min="10" max="35" value="24"><small>10–35°C</small></label>
+        <label>目標設定溫度 <span id="target-value" class="value">22°C</span><input id="target-temp" type="range" min="16" max="30" value="22"><small>16–30°C</small></label>
+        <label>假設室外溫度 <span id="outside-value" class="value">30°C</span><input id="outside-temp" type="range" min="-5" max="45" value="30"><small>-5–45°C，僅供假設</small></label>
+        <label>保溫係數 <span id="insulation-value" class="value">0.12</span><input id="insulation" type="range" min="2" max="30" value="12"><small>係數越高，模型中的室內外熱交換越快</small></label>
+      </div>
+      <div class="duration-row"><label for="hours">模擬時長</label><select id="hours"><option value="3">3 小時</option><option value="6" selected>6 小時</option><option value="9">9 小時</option><option value="12">12 小時</option></select><button id="run" class="button" type="button">執行情境模擬</button></div>
+    </section>
+
+    <section class="summary-grid" aria-label="模擬摘要">
+      <article class="panel summary-card"><span>模擬結束溫度</span><strong id="final-temp">—</strong><small>簡化公式結果</small></article>
+      <article class="panel summary-card"><span>與目標設定差距</span><strong id="target-gap">—</strong><small>不是設備控制效果</small></article>
+      <article class="panel summary-card"><span>模擬狀態</span><strong id="result-state">待執行</strong><small id="state-note">按下按鈕以產生結果</small></article>
+    </section>
+
+    <section class="panel chart-panel" aria-labelledby="chart-title">
+      <div class="section-title"><div><p class="eyebrow">SIMULATED SERIES</p><h2 id="chart-title">逐時溫度變化</h2></div><span class="local-label">單位：°C</span></div>
+      <div id="chart" class="chart" role="img" aria-label="逐時溫度模擬結果"></div>
+      <p id="status" class="status" role="status" aria-live="polite">尚未執行情境。</p>
+    </section>
+    <footer><span>Lightning Empire · 本機概念原型</span><span>不連 Uber Driver、Uber Eats、foodpanda、外部 API 或任何設備。</span></footer>
+  </main>
+</body>
+</html>
