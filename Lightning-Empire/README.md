@@ -1,3 +1,87 @@
+
+# ⚡ Lightning Empire｜Project Image Gallery
+### Wshao777 × OPER AI
+**專案圖片紀錄・開發歷程・AI 系統整合**
+
+---
+
+## 1. Telegram 系統紀錄
+
+![Telegram System](./assets/Screenshot_20261206_221155_Telegram.jpg)
+
+## 2. Lightning Empire 系統圖片
+
+![Lightning Empire](./assets/file_0000000008348209bb9cf222f71048e4.png)
+
+## 3. Chrome 開發與操作紀錄
+
+### 2026-11-29
+
+![Chrome 053503](./assets/Screenshot_20261129_053503_Chrome.jpg)
+
+![Chrome 053509](./assets/Screenshot_20261129_053509_Chrome.jpg)
+
+![Chrome 053514](./assets/Screenshot_20261129_053514_Chrome.jpg)
+
+![Chrome 053519](./assets/Screenshot_20261129_053519_Chrome.jpg)
+
+![Chrome 053528](./assets/Screenshot_20261129_053528_Chrome.jpg)
+
+![Chrome 053531](./assets/Screenshot_20261129_053531_Chrome.jpg)
+
+### 2026-11-30
+
+![Chrome 011829](./assets/Screenshot_20261130_011829_Chrome.jpg)
+
+![Chrome 011841](./assets/Screenshot_20261130_011841_Chrome.jpg)
+
+![Chrome 011845](./assets/Screenshot_20261130_011845_Chrome.jpg)
+
+## 4. YouTube 開發紀錄
+
+![YouTube](./assets/Screenshot_20261130_033936_YouTube.jpg)
+
+## 5. GitHub 專案紀錄
+
+![GitHub](./assets/Screenshot_20261130_223835_GitHub.jpg)
+
+## 6. ChatGPT AI 協作紀錄
+
+![ChatGPT](./assets/Screenshot_20261201_233732_ChatGPT.jpg)
+
+## 7. Samsung One UI 操作紀錄
+
+![One UI](./assets/Screenshot_20261204_215210_One UI Home.jpg)
+
+## 8. Grok AI 開發紀錄
+
+![Grok 1](./assets/grok_1796442269204.jpg)
+
+![Grok 2](./assets/grok_1796538500548.jpg)
+
+![Grok 3](./assets/grok_1796538750608.jpg)
+
+![Grok 4](./assets/grok_1796538759290.jpg)
+
+---
+
+## 9. OPER AI 官方橫幅
+
+![OPER AI Banner](./assets/lightning-empire-oper-ai-banner.png)
+
+---
+
+## Project Information
+
+- Project: Lightning Empire
+- AI Core: OPER AI
+- Project Owner: Wshao777
+- Repository: Uber_Eats_Driver_Reminder_Bot
+- Branch: Lightning-Empire
+- Format: Markdown Image Gallery
+
+**All images are project documentation and development records.**
+
 # Lightning Empire｜Python 入口（關門工作室）
 
 ## 入口位置
