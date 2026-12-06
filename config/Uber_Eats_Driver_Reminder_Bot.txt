@@ -1,0 +1,35 @@
+Uber_Eats_Driver_Reminder_Bot/
+│
+├── bot.py
+├── config.py
+├── commands.py
+├── reminder.py
+├── order_verify.py
+├── process_time.py
+├── test_manager.py
+├── status.py
+├── logger.py
+├── safety.py
+│
+├── config/
+│   ├── settings.yaml
+│   └── commands.yaml
+│
+├── data/
+│   └── .gitkeep
+│
+├── logs/
+│   └── .gitkeep
+│
+├── tests/
+│   ├── test_commands.py
+│   ├── test_reminder.py
+│   ├── test_order_verify.py
+│   └── test_test_manager.py
+│
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── README.md
+├── CHANGELOG.md
+└── LICENSE
