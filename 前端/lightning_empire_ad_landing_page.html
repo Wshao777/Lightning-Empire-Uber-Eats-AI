@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d19">
+<meta name="description" content="Lightning Empire × OPER AI — 智慧外送分析與 AI 核心整合展示。">
+<title>Lightning Empire × OPER AI｜智慧科技整合</title>
+<style>
+:root{--bg:#080d19;--panel:#101a2c;--panel2:#0d1525;--line:rgba(154,184,225,.16);--text:#edf4ff;--muted:#a7b5cc;--cyan:#6ee7f9;--blue:#6e9dff;--gold:#ffc86b;--green:#8ef0bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(45,101,190,.22),transparent 42%),radial-gradient(ellipse at 5% 35%,rgba(28,178,195,.11),transparent 35%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.04em}.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#9af4ff,#447cff);color:#07101e;font-size:23px;box-shadow:0 0 28px #54dfff55}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}.pill{font-size:12px;color:var(--cyan);border:1px solid #6ee7f955;background:#6ee7f911;border-radius:99px;padding:7px 12px}
+.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.08fr .92fr;gap:50px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-.045em;margin:18px 0}.gradient{background:linear-gradient(100deg,#fff 5%,#80eaff 50%,#86a8ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:620px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s}.btn-primary{color:#06101c;background:linear-gradient(110deg,var(--cyan),#8caeff);box-shadow:0 10px 35px #53cfff30}.btn-secondary{border:1px solid var(--line);background:#ffffff08}.btn:hover{transform:translateY(-2px)}.fine{font-size:12px;color:#8292aa;margin-top:16px}
+.visual{position:relative;min-height:390px;border:1px solid #7ccfff35;border-radius:26px;padding:22px;background:linear-gradient(145deg,#14243b,#0a1222 70%);box-shadow:0 25px 90px #0008,inset 0 1px #ffffff14;overflow:hidden}.visual:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#4bd9ff20;filter:blur(55px);right:-90px;top:-100px}.dash-top{display:flex;justify-content:space-between;align-items:center;color:#c9d9ef;font-size:12px;position:relative}.live{color:var(--green);font-weight:700}.live:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;box-shadow:0 0 12px var(--green)}.core{height:190px;display:grid;place-items:center;position:relative}.orbit{width:170px;height:170px;border:1px solid #6ee7f966;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 50px #4ddfff1c,inset 0 0 35px #4ddfff14;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #80bfff66;border-radius:50%;inset:17px}.orbit:after{inset:-13px;border-color:#6ee7f933}.coreicon{width:92px;height:92px;border-radius:28px;display:grid;place-items:center;font-size:48px;color:#08111f;background:linear-gradient(145deg,#b8fbff,#679bff);box-shadow:0 0 45px #62e7ff66}.node{position:absolute;padding:8px 11px;border:1px solid #8acfff44;background:#0b1729eF;border-radius:10px;font-size:11px;color:#dceaff}.n1{top:15px;left:4px}.n2{top:27px;right:0}.n3{bottom:13px;left:10px}.n4{bottom:4px;right:6px}.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;position:relative}.metric{border:1px solid var(--line);background:#ffffff08;border-radius:12px;padding:12px}.metric strong{display:block;font-size:20px;color:var(--cyan)}.metric span{font-size:10px;color:var(--muted)}
+.section{padding:74px 0}.section-head{max-width:680px;margin-bottom:30px}.section h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:12px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#111d30,#0c1423);border-radius:18px;padding:23px;min-height:190px}.ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#6ee7f916;border:1px solid #6ee7f933;color:var(--cyan);font-size:20px}.card h3{margin:16px 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.architecture{display:grid;grid-template-columns:1fr 1fr;gap:18px}.archbox{border:1px solid var(--line);background:#0e192b;border-radius:18px;padding:24px}.archbox h3{margin:0 0 14px}.stack{display:grid;gap:9px}.stack div{padding:12px 14px;border-radius:10px;background:#ffffff08;border:1px solid var(--line);font-size:14px}.stack b{color:var(--cyan);margin-right:8px}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.tag{font-size:12px;border:1px solid var(--line);padding:6px 10px;border-radius:99px;color:#c6d4e8}.callout{margin-top:20px;padding:15px 17px;border-left:3px solid var(--gold);background:#ffc86b0d;color:#d8c8a7;font-size:13px;border-radius:0 10px 10px 0}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:1px solid #6ee7f955;padding:18px 14px 10px}.step small{color:var(--cyan);letter-spacing:.12em;font-weight:800}.step h3{margin:8px 0;font-size:17px}.step p{font-size:13px;color:var(--muted);margin:0}
+.cta{border:1px solid #75dfff44;border-radius:24px;padding:38px;background:radial-gradient(ellipse at 100% 0%,#478cff30,transparent 45%),linear-gradient(120deg,#11243a,#0c1526);display:flex;align-items:center;justify-content:space-between;gap:25px}.cta p{color:var(--muted);margin:8px 0 0}.footer{padding:35px 0 45px;border-top:1px solid var(--line);color:#8190a7;font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:60px}.visual{min-height:360px}.cards{grid-template-columns:1fr 1fr}.architecture{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.navlinks{display:none}.cta{display:block}.cta .btn{margin-top:20px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}.hero{gap:30px}.hero h1{font-size:43px}.lead{font-size:16px}.cards{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.visual{padding:15px}.metric strong{font-size:17px}.section{padding:55px 0}.cta{padding:25px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#top"><span class="logo">ϟ</span><span>LIGHTNING EMPIRE</span></a>
+  <nav class="navlinks"><a href="#vision">核心願景</a><a href="#modules">整合模組</a><a href="#roadmap">整合流程</a></nav>
+  <span class="pill">AI CORE · CONCEPT SHOWCASE</span>
+</header>
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">LIGHTNING EMPIRE × OPER AI</div>
+    <h1><span class="gradient">讓 AI 系統</span><br>真正連成一體。</h1>
+    <p class="lead">從智慧外送資料分析出發，串接 AI 模型、任務協調、營運洞察與模組治理，打造可逐步驗證、持續擴充的整合式 AI 核心。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/Wshao777/Lightning-Empire-Uber-Eats-AI" target="_blank" rel="noopener">⌘ 查看 GitHub 專案 ↗</a>
+      <a class="btn btn-secondary" href="#modules">探索整合架構 ↓</a>
+    </div>
+    <p class="fine">專案展示頁｜功能與整合狀態以實際程式碼、測試及授權結果為準。</p>
+  </div>
+  <div class="visual" aria-label="OPER AI 核心概念視覺">
+    <div class="dash-top"><span>OPER AI · CENTRAL CORE</span><span class="live">架構展示</span></div>
+    <div class="core">
+      <span class="node n1">資料分析</span><span class="node n2">AI 模型</span>
+      <span class="node n3">任務協調</span><span class="node n4">稽核治理</span>
+      <div class="orbit"><div class="coreicon">ϟ</div></div>
+    </div>
+    <div class="metric-row">
+      <div class="metric"><strong>01</strong><span>中央核心概念</span></div>
+      <div class="metric"><strong>200</strong><span>規劃中的模組規模</span></div>
+      <div class="metric"><strong>∞</strong><span>可擴充架構方向</span></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="vision">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">ONE CONNECTED SYSTEM</div><h2>不是堆疊工具，而是建立共同運作的核心。</h2><p>以一致的任務格式、資料介面、權限邊界與測試標準，讓不同技術模組能夠協同工作，同時保留各模組的獨立性。</p></div>
+    <div class="cards">
+      <article class="card"><div class="ico">◈</div><h3>統一任務入口</h3><p>集中接收任務、拆解工作、分派模組，並追蹤每個步驟的執行狀態。</p></article>
+      <article class="card"><div class="ico">⌘</div><h3>多模型協作</h3><p>依授權與任務需求配置模型服務，保留模型替換、輸出檢查及人工核准機制。</p></article>
+      <article class="card"><div class="ico">⛨</div><h3>權限與稽核</h3><p>採最小權限、操作留痕、停止機制及可重播測試，避免未授權的外部連線或寫入。</p></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="modules">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">MODULAR INTEGRATION</div><h2>從單一核心，連接多種專業模組。</h2><p>以下是整合規劃分類，不代表所有模組已部署或已通過驗收。</p></div>
+    <div class="architecture">
+      <div class="archbox"><h3>OPER AI｜中央協調層</h3><div class="stack">
+        <div><b>01</b> 任務接收與工作流程</div><div><b>02</b> 模組註冊與服務路由</div><div><b>03</b> 身分、權限與核准</div><div><b>04</b> 日誌、監控與緊急停止</div><div><b>05</b> 測試、驗收與版本管理</div>
+      </div></div>
+      <div class="archbox"><h3>應用模組｜專業能力層</h3><div class="stack">
+        <div><b>A</b> 外送營運與資料分析</div><div><b>B</b> AI 模型與智慧推薦</div><div><b>C</b> 防災、能源與環境模擬</div><div><b>D</b> 智慧交通與設備監測</div><div><b>E</b> 國際服務與資訊入口</div>
+      </div><div class="tagrow"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">Database</span><span class="tag">Automated Tests</span></div></div>
+    </div>
+    <div class="callout">整合原則：先盤點現有程式與依賴，再定義介面與資料契約；200 個模組是規劃目標，須逐批確認來源、功能、權限與測試結果。</div>
+  </div>
+</section>
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">INTEGRATION ROADMAP</div><h2>每一步都有依據，每個模組都能驗收。</h2><p>以唯讀盤點開始，確認結構後才進入整合開發；未經核准不改動原始專案。</p></div>
+    <div class="process">
+      <div class="step"><small>PHASE 01</small><h3>唯讀盤點</h3><p>檢查目錄、程式語言、依賴、入口點及現有測試。</p></div>
+      <div class="step"><small>PHASE 02</small><h3>介面對齊</h3><p>定義模組規格、資料格式、錯誤處理與權限邊界。</p></div>
+      <div class="step"><small>PHASE 03</small><h3>分批串接</h3><p>先整合核心路徑，再逐批接入應用模組與模型服務。</p></div>
+      <div class="step"><small>PHASE 04</small><h3>測試驗收</h3><p>執行測試、記錄證據、檢查回復能力，再核准部署。</p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap section">
+  <div class="cta"><div><div class="eyebrow">BUILD THE NEXT CORE</div><h2>讓構想，逐步成為可驗證的系統。</h2><p>從現有 Repository 開始，建立清楚、可靠、可持續擴充的 AI 整合架構。</p></div><a class="btn btn-primary" href="https://github.com/Wshao777/Lightning-Empire-Uber-Eats-AI" target="_blank" rel="noopener">前往專案 Repository ↗</a></div>
+</section>
+</main>
+<footer class="wrap footer"><span>© 2026 Lightning Empire × OPER AI · Project Showcase</span><span>概念展示頁；非 Uber Eats 官方網站，亦不代表任何企業已建立合作關係。</span></footer>
+</body>
+</html>
